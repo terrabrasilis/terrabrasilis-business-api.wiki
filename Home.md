@@ -2,16 +2,16 @@
 
 The business api is the component responsible to provide the JSON to configuration the startup of WebMap application.
 
-As part of documentation of API, one page on Swagger is maintained together code and can be accessed, only internaly, [ by that link](http://terrabrasilis2.dpi.inpe.br:13003/swagger-ui.html).
+As part of documentation of API, one page on Swagger is maintained together code and can be accessed, only internaly, [by that link](http://terrabrasilis2.dpi.inpe.br:13003/swagger-ui.html).
 
 The MongoDB was used as storage tier to keep the JSON documents that represents the configurations.
 
 There are two ways to manage these JSON data.
 
 - A MongoDB client (we recommend the [Compass](https://www.mongodb.com/products/compass));
-- The business API itself (we recommend the [Postman](https://www.getpostman.com/downloads/) to run the api request);
+- The business API itself (we recommend the [Postman](https://www.getpostman.com/downloads/) to run the api requests);
 
-The collection of Postman configuration request can be found [inside the terrabrasilis repository](business-api/postman).
+The collection of Postman configuration request can be found inside ./postman/ in this repository.
 
 ### One use case as an example
 
